@@ -29,7 +29,9 @@ preferred-citation:
       given-names: Sumin
   journal: "中國文學 (Chinese Literature)"
   volume: 129
+  start: 319
+  end: 352
+  doi: 10.21192/scll.129..202611.014
   publisher:
     name: "한국중국어문학회 (Korean Society for Chinese Language and Literature)"
   year: 2026
-  # TODO: 게재 뒤 쪽수·DOI를 채울 것 (start / end / doi)
